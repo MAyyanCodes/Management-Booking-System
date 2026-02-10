@@ -1,0 +1,18 @@
+======================================
+         FLIGHT BOARDING PASS
+======================================
+Booking ID: 2002
+Passenger: rayyan
+Phone: 23457876554
+Email: ajf
+
+Flight: p-k 302
+Route: lhr to spain
+Departure: 11 pm
+Arrival: 4 am
+
+Seat: Row 1, Seat 2
+Class: FIRST CLASS
+Fare: Rs. 25000
+Booked: 2026-02-09 23:50:12
+======================================
